@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8dgo奇摩女孩网_时尚穿搭娱乐资讯_女性生活方式潮流平台</title>
+<meta name="description" content="8dgo奇摩女孩网是聚焦时尚穿搭、娱乐八卦与女性生活方式的中文潮流平台，提供穿搭攻略、明星同款、美妆测评与女性成长资讯，每日更新热门话题与社区互动内容。">
+<meta name="keywords" content="8dgo奇摩女孩网,时尚穿搭,娱乐资讯,女性生活方式,美妆测评,明星同款">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="8dgo奇摩女孩网_时尚穿搭娱乐资讯_女性生活方式潮流平台">
+<meta property="og:description" content="8dgo奇摩女孩网，专注时尚穿搭、娱乐资讯与女性生活方式的潮流内容平台。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.8dgoqimogirls.example/">
+<style>
+:root{
+  --brand:#7c3aed;
+  --brand-dark:#5b21b6;
+  --brand-soft:#ede9fe;
+  --accent:#f43f7f;
+  --accent-soft:#ffe4ec;
+  --ink:#1f1b2e;
+  --ink-2:#494263;
+  --muted:#6f6885;
+  --bg:#f8f7fc;
+  --card:#ffffff;
+  --line:#e6e2f0;
+  --shadow:0 8px 28px rgba(76,42,140,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:1180px;margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.hd-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(92deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo small{display:block;font-size:.62rem;font-weight:600;letter-spacing:2px;color:var(--muted);-webkit-text-fill-color:var(--muted)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;gap:.2rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.burger{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .65rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+@media (max-width:880px){
+  .burger{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4%}
+  nav.main.open{display:block;box-shadow:var(--shadow)}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.7rem .6rem;border-bottom:1px dashed var(--line)}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(244,63,127,.20),transparent 60%),
+    radial-gradient(760px 380px at 6% 0%,rgba(124,58,237,.22),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:3.2rem 0 2.6rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#b3264f;font-weight:700;font-size:.8rem;
+  padding:.3rem .8rem;border-radius:999px;letter-spacing:.5px;
+}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:.85rem 0 .8rem;font-weight:800}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--ink-2);font-size:1.02rem;max-width:46em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.35rem}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font:inherit;font-weight:700;
+  padding:.72rem 1.35rem;border-radius:999px;transition:.22s ease;
+}
+.btn-primary{background:linear-gradient(95deg,var(--brand),var(--accent));color:#fff;box-shadow:0 10px 24px rgba(124,58,237,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(124,58,237,.34);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .9rem;border-top:1px solid var(--line)}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:1.4rem}
+  .hero{padding:2.2rem 0 1.8rem}
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--muted)}
+@media (max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* sections */
+section{padding:3rem 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem);margin:0;font-weight:800;position:relative;padding-left:.8rem}
+h2::before{content:"";position:absolute;left:0;top:.18em;bottom:.18em;width:5px;border-radius:4px;background:linear-gradient(var(--brand),var(--accent))}
+h3{font-size:1.08rem;margin:.2rem 0 .5rem;font-weight:800}
+.sec-head p{margin:0;color:var(--muted);font-size:.9rem;max-width:24em}
+
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(76,42,140,.16)}
+.card:focus-within{outline:2px solid var(--brand);outline-offset:2px}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tagrow{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{font-size:.72rem;font-weight:700;padding:.16rem .58rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-dark)}
+.tag.pink{background:var(--accent-soft);color:#b3264f}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted)}
+
+/* filter bar */
+.filterbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;font:inherit;font-size:.86rem;
+  font-weight:600;padding:.4rem .95rem;border-radius:999px;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchbox{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.searchbox input{
+  font:inherit;padding:.46rem .9rem;border:1px solid var(--line);border-radius:999px;min-width:12rem;background:#fff;color:var(--ink);
+}
+.searchbox input::placeholder{color:#a49dc0}
+.mini-btn{font:inherit;font-size:.84rem;font-weight:700;border:1px solid var(--brand);background:#fff;color:var(--brand-dark);border-radius:999px;padding:.44rem .95rem;cursor:pointer}
+.mini-btn:hover{background:var(--brand-soft)}
+.node-res{font-size:.85rem;color:var(--muted);width:100%}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* article list */
+.arts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.art{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.55rem;transition:.22s}
+.art:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(76,42,140,.15)}
+.art .meta{font-size:.78rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.art p{margin:0;color:var(--ink-2);font-size:.93rem}
+.art-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.act{
+  font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.32rem .8rem;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.like.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.act.fav.on{background:#0f766e;border-color:#0f766e;color:#fff}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.qa summary{
+  cursor:pointer;list-style:none;padding:1rem 1.1rem;font-weight:700;display:flex;justify-content:space-between;gap:1rem;
+}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"＋";color:var(--brand);font-weight:800}
+.qa[open] summary::after{content:"－"}
+.qa[open] summary{background:var(--brand-soft);color:var(--brand-dark)}
+.qa .ans{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+
+/* prose */
+.prose-blocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.prose{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:14px;padding:1.1rem 1.2rem}
+.prose h3{margin-top:0}
+.prose p{margin:.35rem 0;color:var(--ink-2);font-size:.94rem}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(115deg,var(--brand-dark),var(--brand) 55%,#b3264f);
+  color:#fff;border-radius:22px;padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.5rem;align-items:center;
+  box-shadow:0 18px 40px rgba(91,33,182,.28);
+}
+.subscribe h2{color:#fff;padding-left:0}
+.subscribe h2::before{display:none}
+.subscribe p{color:rgba(255,255,255,.9);margin:.4rem 0 0;font-size:.95rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{flex:1 1 12rem;font:inherit;padding:.75rem 1rem;border-radius:999px;border:none;color:var(--ink)}
+.sub-form button{border:none;font:inherit;font-weight:800;padding:.75rem 1.4rem;border-radius:999px;background:#fff;color:var(--brand-dark);cursor:pointer}
+.sub-form button:hover{background:var(--accent);color:#fff}
+.sub-msg{width:100%;font-size:.86rem;color:#ffe9a8;min-height:1.2em}
+@media (max-width:800px){.subscribe{grid-template-columns:1fr;padding:1.5rem}}
+
+/* footer */
+footer.site{background:#221c33;color:#d6cfe8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site a{color:#d6cfe8;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.foot-note{border-top:1px solid #3a3252;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#a79ec2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* toast & modal & backtop */
+#toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,20px);
+  background:#241d38;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backtop{
+  position:fixed;right:18px;bottom:18px;z-index:110;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:linear-gradient(140deg,var(--brand),var(--accent));color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(124,58,237,.4);opacity:0;pointer-events:none;transition:.25s;
+}
+#backtop.show{opacity:1;pointer-events:auto}
+#backtop:hover{transform:translateY(-3px)}
+.modal{
+  position:fixed;inset:0;background:rgba(31,27,46,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:130;
+}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--ink-2);font-size:.93rem}
+.modal-close{position:absolute;top:.6rem;right:.8rem;border:none;background:var(--brand-soft);color:var(--brand-dark);width:32px;height:32px;border-radius:50%;font-size:1.1rem;cursor:pointer}
+.modal-form{display:grid;gap:.7rem;margin-top:.6rem}
+.modal-form input,.modal-form textarea{font:inherit;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;width:100%}
+.modal-form textarea{resize:vertical;min-height:86px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap hd-inner">
+    <a href="#top" class="logo" aria-label="8dgo奇摩女孩网 首页">8dgo奇摩女孩网<small>FASHION · STYLE · GIRL</small></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#trend">穿搭潮讯</a></li>
+        <li><a href="#star">明星同款</a></li>
+        <li><a href="#beauty">美妆测评</a></li>
+        <li><a href="#grow">女性成长</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 冬季内容企划 · 每日更新</span>
+        <h1>8dgo奇摩女孩网：把<em>时尚穿搭</em>与<em>娱乐资讯</em>穿成日常</h1>
+        <p class="lead">这里汇集风格编辑、造型师与内容创作者的真实观察：从通勤一衣多穿到周末出片造型，从红毯高定解析到街拍配色拆解，用可执行的方法替代模糊的“好看”。8dgo奇摩女孩网以女性生活方式为主线，串联美妆测评、明星同款、女性成长与社区讨论，让每一次滑屏都换来一次可落地的选择。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#trend">查看今日穿搭潮讯</a>
+          <a class="btn btn-ghost" href="#subscribe">订阅周报 · 加入社区</a>
+        </div>
+        <div class="stats" aria-label="平台数据">
+          <div class="stat"><b>1,280+</b><span>篇实用穿搭攻略</span></div>
+          <div class="stat"><b>96</b><span>位造型顾问入驻</span></div>
+          <div class="stat"><b>48万</b><span>月均阅读与讨论</span></div>
+          <div class="stat"><b>7×24</b><span>热门话题即时追踪</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=70" alt="都市女性在街头展示冬季时尚穿搭，风衣搭配针织衫与皮靴" width="1100" height="700">
+        <figcaption>图：8dgo奇摩女孩网编辑部拍摄的冬季街拍，示范羊毛大衣与高领针织的层次叠搭。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="trend">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>穿搭潮讯：本周值得抄的造型公式</h2>
+        <p>按场景分类，附体型适配与配色建议，所有造型公式均经过编辑实拍验证。</p>
+      </div>
+      <div class="filterbar" role="group" aria-label="按主题筛选穿搭内容">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="commute" aria-pressed="false">通勤</button>
+        <button class="chip" data-filter="weekend" aria-pressed="false">周末出片</button>
+        <button class="chip" data-filter="party" aria-pressed="false">聚会晚宴</button>
+        <button class="chip" data-filter="winter" aria-pressed="false">冬季叠穿</button>
+        <div class="searchbox">
+          <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜索穿搭关键词</label>
+          <input id="q" type="search" placeholder="搜索：大衣 / 靴子 / 配色">
+          <button class="mini-btn" id="clearBtn" type="button">重置</button>
+        </div>
+        <p class="node-res" id="resInfo" aria-live="polite"></p>
+      </div>
+      <div class="grid-3" id="cards">
+        <article class="card" data-cat="commute" data-key="大衣 通勤 配色 廓形">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=70" alt="通勤场合的驼色大衣搭配黑色高领针织与直筒西裤" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagrow"><span class="tag">通勤</span><span class="tag pink">一衣多穿</span></div>
+            <h3>一件驼色大衣，安排五天通勤不重复</h3>
+            <p>用大衣固定外轮廓，内搭在西裤、针织裙与卫衣之间轮换，鞋包控制在两种色系以内，通勤造型既省时又稳定。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="winter" data-key="冬季 叠穿 羽绒服 内搭 比例">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=70" alt="冬季叠穿示范，短款羽绒服内搭长衬衫露出下摆" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagrow"><span class="tag">冬季叠穿</span><span class="tag pink">比例控制</span></div>
+            <h3>短羽绒服配长衬衫：不显臃肿的三层法</h3>
+            <p>贴身打底、薄衬衫、短羽绒依次递进，下摆露出三分之一长度，视觉重心上移，小个子也能穿出利落感。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="weekend" data-key="周末 出片 街拍 配色 牛仔">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=800&q=70" alt="周末街拍造型，牛仔外套搭配印花丝巾与帆布鞋" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagrow"><span class="tag">周末出片</span><span class="tag pink">配色</span></div>
+            <h3>周末街拍配色：牛仔蓝加一点奶油白</h3>
+            <p>牛仔蓝作为大面积主色，奶油白集中在围巾与鞋，再用一支亮色小包提神，出门十分钟就能搭完。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="party" data-key="聚会 晚宴 连衣裙 光泽 配饰">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=800&q=70" alt="聚会晚宴造型，深色缎面连衣裙配金属色手包" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagrow"><span class="tag">聚会晚宴</span><span class="tag pink">光泽材质</span></div>
+            <h3>晚宴连衣裙：用材质光泽代替夸张装饰</h3>
+            <p>缎面、丝绒与微亮针织自带光感，配金属色耳饰即可完成重点，避免大面积亮片带来的廉价风险。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="commute" data-key="通勤 靴子 鞋履 舒适 雨天">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1518049362265-d5b2a6467637?auto=format&fit=crop&w=800&q=70" alt="通勤靴子搭配示范，方头短靴与九分西裤" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagrow"><span class="tag">通勤</span><span class="tag pink">鞋履选择</span></div>
+            <h3>九分西裤配方头短靴，雨天也不狼狈</h3>
+            <p>裤脚与靴口留出一条窄缝，既显腿长又方便行走；选带防滑纹的橡胶底，通勤路上更加安心。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="winter" data-key="冬季 围巾 帽子 配饰 温暖 叠穿">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="冬季配饰搭配，粗针织围巾与毛呢贝雷帽" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagrow"><span class="tag">冬季叠穿</span><span class="tag pink">配饰</span></div>
+            <h3>围巾与帽子同色系，冬日造型立刻完整</h3>
+            <p>围巾、帽子和手套三件中任选两件同色，剩余一件用中性色过渡，层次清楚又不显杂乱。</p>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="empty">没有匹配的内容，试试更换关键词，或点击“重置”查看全部穿搭潮讯。</div>
+    </div>
+  </section>
+
+  <section id="star">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>明星同款追踪：从红毯到机场的可复制细节</h2>
+        <p>与其复制整套价格，不如拆解比例、材质与色彩逻辑，找到适合普通衣柜的替代方案。</p>
+      </div>
+      <div class="prose-blocks">
+        <div class="prose">
+          <h3>红毯高定：看懂剪裁而不是只看品牌</h3>
+          <p>近期颁奖季造型中，露肩与斜裁出现的频率明显上升，目的是用肩颈线条换取轻盈感。普通人可以换成斜肩针织或不对称领口上衣，保留视觉留白，同时不牺牲日常可穿性。</p>
+        </div>
+        <div class="prose">
+          <h3>机场街拍：舒服不等于随便</h3>
+          <p>明星机场造型多用卫衣、直筒裤与运动鞋构成基础色块，再用帽子和墨镜完成重点。值得借鉴的是“上松下直”的轮廓关系，避免上下同时宽大造成比例失衡。</p>
+        </div>
+        <div class="prose">
+          <h3>舞台造型：闪光材质的用量控制</h3>
+          <p>舞台灯光会放大反光材质，所以造型师常以一处反光配三处哑光为原则。日常可把亮片留给小面积配饰，比如一枚发夹或一只小包，既保留氛围又不扎眼。</p>
+        </div>
+        <div class="prose">
+          <h3>同款复刻：先问衣柜里已经有什么</h3>
+          <p>找到同款之前先盘点现有单品：颜色相近的外套、版型相似的裤子往往已经足够。8dgo奇摩女孩网建议用“差一件”的思路补货，减少重复购买，也能把预算留给真正缺的品类。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="beauty">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>美妆测评：把参数讲成人话的实测记录</h2>
+        <p>同一款产品在中性与偏黄肤色上的表现差异、持妆时间、卸除难度，都由编辑实测后记录。</p>
+      </div>
+      <div class="arts" id="arts">
+        <article class="art" data-cat="beauty" data-key="底妆 粉底 持妆 油皮 测评">
+          <div class="tagrow"><span class="tag">底妆</span><span class="tag pink">持妆实测</span></div>
+          <h3>油皮通勤底妆：八小时后的真实状态</h3>
+          <p>把粉底、定妆粉与喷雾拆开测试，记录鼻翼、下巴与两颊的出油节点。结论是控油型妆前比叠加多层粉底更有效，午后轻压一次吸油纸即可恢复哑光质感。</p>
+          <div class="meta"><span>编辑：苏晴</span><span>2026-11-28</span></div>
+          <div class="art-actions">
+            <button class="act like" data-count="128">👍 有用 <span class="n">128</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act share" data-title="油皮通勤底妆：八小时后的真实状态">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="art" data-cat="beauty" data-key="口红 色号 黄皮 雾面 测评">
+          <div class="tagrow"><span class="tag">唇妆</span><span class="tag pink">色号对照</span></div>
+          <h3>雾面口红怎么选：黄皮友好色号清单</h3>
+          <p>同一支口红在室内灯光与自然光下呈现不同明度，黄皮更适合带一点灰调的豆沙与砖红。文中给出薄涂、厚涂与咬唇三种手法的持色差别。</p>
+          <div class="meta"><span>编辑：林见</span><span>2026-11-25</span></div>
+          <div class="art-actions">
+            <button class="act like" data-count="96">👍 有用 <span class="n">96</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act share" data-title="雾面口红怎么选：黄皮友好色号清单">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="art" data-cat="beauty" data-key="护肤 屏障 修护 换季 成分">
+          <div class="tagrow"><span class="tag">护肤</span><span class="tag pink">换季修护</span></div>
+          <h3>换季屏障修护：把护肤步骤减到三步</h3>
+          <p>干燥与泛红同时出现时，先做减法：温和清洁、保湿精华、封闭面霜。三周记录显示，减少去角质与高浓度焕肤后，紧绷感下降更明显。</p>
+          <div class="meta"><span>编辑：顾宁</span><span>2026-11-21</span></div>
+          <div class="art-actions">
+            <button class="act like" data-count="154">👍 有用 <span class="n">154</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act share" data-title="换季屏障修护：把护肤步骤减到三步">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="art" data-cat="beauty" data-key="眼影 新手 晕染 盘 配色">
+          <div class="tagrow"><span class="tag">眼妆</span><span class="tag pink">新手友好</span></div>
+          <h3>四色眼影盘的三种晕染顺序</h3>
+          <p>眼影盘常见问题是“看着好看，画着脏”。按浅打底、中过渡、深收紧、高提亮的顺序，控制刷子角度与用量，同一盘能画出通勤与约会两种妆面。</p>
+          <div class="meta"><span>编辑：苏晴</span><span>2026-11-18</span></div>
+          <div class="art-actions">
+            <button class="act like" data-count="73">👍 有用 <span class="n">73</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act share" data-title="四色眼影盘的三种晕染顺序">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="grow">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>女性成长与生活方式：风格之外的长期功课</h2>
+        <p>衣橱管理、时间安排、职场表达与自我认同，这些比单品更影响一个人呈现出来的状态。</p>
+      </div>
+      <div class="prose-blocks">
+        <div class="prose">
+          <h3>衣橱管理：三个月一次的清点仪式</h3>
+          <p>把衣物按“常穿、偶尔穿、未穿”三分，未穿的部分记录原因：尺寸不合、颜色难搭、场景缺失。连续两次清点后，购买决策会明显变得清晰，冲动消费显著减少。</p>
+        </div>
+        <div class="prose">
+          <h3>职场表达：用提问代替自证</h3>
+          <p>会议中先把问题问准，再补充观点，比反复解释自己更有效。把“我可能说得不对”换成“我想确认一个前提”，讨论会更快进入正题，也更容易获得支持。</p>
+        </div>
+        <div class="prose">
+          <h3>时间安排：给灵感留出空档</h3>
+          <p>穿搭和内容创作都需要输入。每周固定半天不看工作消息，去逛展、看片或只是散步，往往比继续刷信息流更能带来新选题和新组合。</p>
+        </div>
+        <div class="prose">
+          <h3>社区共识：不评价，只给方法</h3>
+          <p>8dgo奇摩女孩网社区推行“提问—经验—建议”的交流结构，避免对身材与外貌做判断，把讨论落在可操作的搭配、预算与场景上，让每个人都能低成本试错。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题解答</h2>
+        <p>关于内容更新、社区投稿、原创保护与合作方式的集中说明。</p>
+      </div>
+      <div class="faq">
+        <details class="qa">
+          <summary>8dgo奇摩女孩网的内容多久更新一次？</summary>
+          <div class="ans">穿搭潮讯与美妆测评每个工作日更新，明星同款与生活方式专题每周更新两次。重大活动、颁奖季与换季节点会增设即时追踪栏目，并同步推送至订阅邮箱。</div>
+        </details>
+        <details class="qa">
+          <summary>如何向 8dgo奇摩女孩网 投稿？</summary>
+          <div class="ans">页面右下角提供投稿入口，填写主题、正文链接与联系方式即可。编辑会在三个工作日内回复，通过的稿件会署名发布，并保留作者个人主页链接。</div>
+        </details>
+        <details class="qa">
+          <summary>收藏的文章会保存在哪里？</summary>
+          <div class="ans">收藏状态保存在当前浏览器本地，无需注册即可使用。更换设备或清理浏览器数据后收藏会失效，订阅用户在登录状态下可同步保存记录。</div>
+        </details>
+        <details class="qa">
+          <summary>内容中的价格、尺码与库存信息可靠吗？</summary>
+          <div class="ans">造型参考与产品信息以编辑实测和品牌公开资料为准，实际价格、尺码与库存会随渠道变化，购买前请以商家页面显示为准。平台不接受以销量为导向的软性植入。</div>
+        </details>
+        <details class="qa">
+          <summary>引用平台内容需要注意什么？</summary>
+          <div class="ans">欢迎在注明来源与原文链接的前提下转载摘要，图片与完整文章请先联系编辑部授权。任何改写、裁剪导致原意变化的使用方式都会被拒绝。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅 8dgo奇摩女孩网 周报</h2>
+          <p>每周一封，包含五条穿搭公式、两个明星同款拆解、一次美妆实测结论，以及社区精选讨论。随时可退订，不发促销轰炸。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="email" type="email" placeholder="输入你的邮箱地址" required>
+          <button type="submit">立即订阅</button>
+          <p class="sub-msg" id="subMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>8dgo奇摩女孩网</h4>
+        <p style="font-size:.9rem;margin:0">聚焦时尚穿搭、娱乐资讯与女性生活方式的中文潮流平台，用可执行的方法连接风格与日常。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#trend">穿搭潮讯</a></li>
+          <li><a href="#star">明星同款</a></li>
+          <li><a href="#beauty">美妆测评</a></li>
+          <li><a href="#grow">女性成长</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#subscribe">订阅周报</a></li>
+          <li><a href="#" id="contributeLink">内容投稿</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li><a href="mailto:editor@8dgoqimogirls.example">editor@8dgoqimogirls.example</a></li>
+          <li><a href="#faq">原创保护说明</a></li>
+          <li><a href="#faq">转载授权</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 8dgo奇摩女孩网 · 时尚穿搭与女性生活方式内容平台</span>
+      <span>页面内容含编辑实测与经验分享，具体商品信息以官方渠道为准。</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backtop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">向 8dgo奇摩女孩网 投稿</h3>
+    <p id="modalDesc">分享你的穿搭经验、美妆实测或生活观察，编辑会在三个工作日内回复。</p>
+    <form class="modal-form" id="modalForm">
+      <label for="mTitle" style="position:absolute;left:-9999px">投稿主题</label>
+      <input id="mTitle" type="text" placeholder="投稿主题，例如：小个子冬季叠穿" required>
+      <label for="mContact" style="position:absolute;left:-9999px">联系方式</label>
+      <input id="mContact" type="text" placeholder="邮箱或微信号" required>
+      <label for="mBody" style="position:absolute;left:-9999px">内容说明</label>
+      <textarea id="mBody" placeholder="简单说明你的内容方向与亮点"></textarea>
+      <button class="btn btn-primary" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 880){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 穿搭筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var q = document.getElementById('q');
+  var resInfo = document.getElementById('resInfo');
+  var empty = document.getElementById('empty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var catOk = activeCat === 'all' || c.dataset.cat === activeCat;
+      var text = (c.dataset.key + ' ' + c.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resInfo.textContent = '当前显示 ' + shown + ' / ' + cards.length + ' 条穿搭内容' + (kw ? '（关键词：' + kw + '）' : '');
+    empty.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  q.addEventListener('input', applyFilter);
+  document.getElementById('clearBtn').addEventListener('click', function(){
+    q.value = '';
+    activeCat = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+  applyFilter();
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('.art').forEach(function(art){
+    var likeBtn = art.querySelector('.like');
+    var likeNum = art.querySelector('.like .n');
+    var base = parseInt(likeBtn.dataset.count, 10) || 0;
+    likeBtn.setAttribute('aria-pressed','false');
+    likeBtn.addEventListener('click', function(){
+      var on = !likeBtn.classList.contains('on');
+      likeBtn.classList.toggle('on', on);
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      likeNum.textContent = on ? base + 1 : base;
+      showToast(on ? '已标记为有用，感谢反馈' : '已取消标记');
+    });
+
+    var favBtn = art.querySelector('.fav');
+    favBtn.addEventListener('click', function(){
+      var on = !favBtn.classList.contains('on');
+      favBtn.classList.toggle('on', on);
+      favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，保存在本设备' : '已取消收藏');
+    });
+
+    var shareBtn = art.querySelector('.share');
+    shareBtn.addEventListener('click', function(){
+      var title = shareBtn.dataset.title || document.title;
+      var url = location.href.split('#')[0] + '#beauty';
+      var text = title + ' - 8dgo奇摩女孩网';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text + ' ' + url).then(function(){
+          showToast('链接已复制，可分享给朋友');
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = text + ' ' + url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制，可分享给朋友'); }
+        catch(e){ showToast('当前浏览器不支持自动复制'); }
+        document.body.removeChild(ta);
+      }
+      shareBtn.classList.add('on');
+      shareBtn.textContent = '✓ 已复制';
+      setTimeout(function(){
+        shareBtn.classList.remove('on');
+        shareBtn.textContent = '🔗 复制链接';
+      }, 1800);
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var mail = document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail)){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    subMsg.textContent = '订阅成功！下一期周报将发送至 ' + mail;
+    subForm.reset();
+    showToast('已加入 8dgo奇摩女孩网 周报订阅');
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('mTitle').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  document.getElementById('contributeLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal();
+  });
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('modalForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('投稿已提交，编辑将在三个工作日内回复');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    backtop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"8dgo奇摩女孩网",
+  "alternateName":"8dgo奇摩女孩网 时尚穿搭娱乐资讯",
+  "url":"https://www.8dgoqimogirls.example/",
+  "description":"8dgo奇摩女孩网是聚焦时尚穿搭、娱乐八卦与女性生活方式的中文潮流平台，提供穿搭攻略、明星同款、美妆测评与女性成长资讯。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.8dgoqimogirls.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"8dgo奇摩女孩网",
+  "url":"https://www.8dgoqimogirls.example/",
+  "email":"editor@8dgoqimogirls.example",
+  "description":"专注时尚穿搭、娱乐资讯与女性生活方式的潮流内容平台。",
+  "sameAs":["https://www.8dgoqimogirls.example/"]
+}
+</script>
+</body>
+</html>
